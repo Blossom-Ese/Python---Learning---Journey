@@ -1,0 +1,13 @@
+# Microscopy Problem
+
+# Subroutine to calculate magnication
+def calculate_magnifiaction(image_size, actual_size):
+    return  image_size / actual_size 
+    
+
+
+# Main program
+image_size = 0.4
+actual_size = 0.008
+magnification = calculate_magnifiaction(image_size, actual_size)
+print(f"The magnification is equal to {magnification}")
