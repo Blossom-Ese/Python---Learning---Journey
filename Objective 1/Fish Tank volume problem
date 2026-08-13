@@ -1,0 +1,14 @@
+# Fish Tank volume problem
+
+# Subroutine that will output volume of fish tank
+def volume_fish_tank(length, depth, height):
+    return length * depth * height / 1000
+
+# Main program
+length = 10
+depth = 20
+height = 8
+answer =  volume_fish_tank(length, depth, height)
+
+print(f"The volume of the fish tank is {answer}")
+
