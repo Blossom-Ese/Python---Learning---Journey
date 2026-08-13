@@ -1,0 +1,14 @@
+# Characters problem
+
+# Subroutine to output problem
+def char():
+    digits = "0123456789"
+    character = "abcdABCD@#!£"
+    alphanumerics = digits + " " + character
+
+    print(f"The digits are {digits}")
+    print(f"The character are {character}")
+    print(f"The alphanumerics are: {digits}{character}")
+          
+# main program
+char()
